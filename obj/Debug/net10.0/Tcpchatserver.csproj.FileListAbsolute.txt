@@ -1,0 +1,14 @@
+C:\Users\Admin\RiderProjects\Tcpchatserver\bin\Debug\net10.0\Tcpchatserver.exe
+C:\Users\Admin\RiderProjects\Tcpchatserver\bin\Debug\net10.0\Tcpchatserver.deps.json
+C:\Users\Admin\RiderProjects\Tcpchatserver\bin\Debug\net10.0\Tcpchatserver.runtimeconfig.json
+C:\Users\Admin\RiderProjects\Tcpchatserver\bin\Debug\net10.0\Tcpchatserver.dll
+C:\Users\Admin\RiderProjects\Tcpchatserver\bin\Debug\net10.0\Tcpchatserver.pdb
+C:\Users\Admin\RiderProjects\Tcpchatserver\obj\Debug\net10.0\Tcpchatserver.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\RiderProjects\Tcpchatserver\obj\Debug\net10.0\Tcpchatserver.AssemblyInfoInputs.cache
+C:\Users\Admin\RiderProjects\Tcpchatserver\obj\Debug\net10.0\Tcpchatserver.AssemblyInfo.cs
+C:\Users\Admin\RiderProjects\Tcpchatserver\obj\Debug\net10.0\Tcpchatserver.csproj.CoreCompileInputs.cache
+C:\Users\Admin\RiderProjects\Tcpchatserver\obj\Debug\net10.0\Tcpchatserver.dll
+C:\Users\Admin\RiderProjects\Tcpchatserver\obj\Debug\net10.0\refint\Tcpchatserver.dll
+C:\Users\Admin\RiderProjects\Tcpchatserver\obj\Debug\net10.0\Tcpchatserver.pdb
+C:\Users\Admin\RiderProjects\Tcpchatserver\obj\Debug\net10.0\Tcpchatserver.genruntimeconfig.cache
+C:\Users\Admin\RiderProjects\Tcpchatserver\obj\Debug\net10.0\ref\Tcpchatserver.dll
